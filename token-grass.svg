@@ -1,0 +1,397 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="265" viewBox="0 0 800 265" font-family="'Noto Sans CJK KR', 'Noto Sans', sans-serif">
+<rect width="800" height="265" fill="#FBFBFC"/>
+<text x="34" y="34" font-size="20" font-weight="700" fill="#1F1F21">토큰 활동 — AI를 얼마나 많이 쓰는지 보여주는 기록 (2026.03 - 2027.02)</text>
+<text x="34" y="58" font-size="13" fill="#6B6B70">1년간 총 288,302,105,132 토큰 · 1,000회 · 일평균 789,870,000 토큰 · 12.10 04:32 갱신</text>
+<text x="34" y="84" font-size="11" fill="#8A8A90">3월</text>
+<text x="104" y="84" font-size="11" fill="#8A8A90">4월</text>
+<text x="160" y="84" font-size="11" fill="#8A8A90">5월</text>
+<text x="230" y="84" font-size="11" fill="#8A8A90">6월</text>
+<text x="286" y="84" font-size="11" fill="#8A8A90">7월</text>
+<text x="342" y="84" font-size="11" fill="#8A8A90">8월</text>
+<text x="412" y="84" font-size="11" fill="#8A8A90">9월</text>
+<text x="468" y="84" font-size="11" fill="#8A8A90">10월</text>
+<text x="524" y="84" font-size="11" fill="#8A8A90">11월</text>
+<text x="594" y="84" font-size="11" fill="#8A8A90">12월</text>
+<text x="650" y="84" font-size="11" fill="#8A8A90">1월</text>
+<text x="720" y="84" font-size="11" fill="#8A8A90">2월</text>
+<text x="28" y="103" font-size="10" fill="#8A8A90" text-anchor="end">일</text>
+<text x="28" y="117" font-size="10" fill="#8A8A90" text-anchor="end">월</text>
+<text x="28" y="131" font-size="10" fill="#8A8A90" text-anchor="end">화</text>
+<text x="28" y="145" font-size="10" fill="#8A8A90" text-anchor="end">수</text>
+<text x="28" y="159" font-size="10" fill="#8A8A90" text-anchor="end">목</text>
+<text x="28" y="173" font-size="10" fill="#8A8A90" text-anchor="end">금</text>
+<text x="28" y="187" font-size="10" fill="#8A8A90" text-anchor="end">토</text>
+<rect class="cell" x="34" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-01 · 기록 없음</title></rect>
+<rect class="cell" x="34" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-02 · 기록 없음</title></rect>
+<rect class="cell" x="34" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-03 · 기록 없음</title></rect>
+<rect class="cell" x="34" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-04 · 기록 없음</title></rect>
+<rect class="cell" x="34" y="148" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-05 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="34" y="162" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-06 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="34" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-07 · 기록 없음</title></rect>
+<rect class="cell" x="48" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-08 · 기록 없음</title></rect>
+<rect class="cell" x="48" y="106" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-09 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="48" y="120" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-10 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="48" y="134" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-11 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="48" y="148" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-12 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="48" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-13 · 기록 없음</title></rect>
+<rect class="cell" x="48" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-14 · 기록 없음</title></rect>
+<rect class="cell" x="62" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-15 · 기록 없음</title></rect>
+<rect class="cell" x="62" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-16 · 기록 없음</title></rect>
+<rect class="cell" x="62" y="120" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-17 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="62" y="134" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-18 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="62" y="148" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-19 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="62" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-20 · 기록 없음</title></rect>
+<rect class="cell" x="62" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-21 · 기록 없음</title></rect>
+<rect class="cell" x="76" y="92" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-03-22 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="76" y="106" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-23 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="76" y="120" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-03-24 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="76" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-25 · 기록 없음</title></rect>
+<rect class="cell" x="76" y="148" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-26 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="76" y="162" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-27 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="76" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-28 · 기록 없음</title></rect>
+<rect class="cell" x="90" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-03-29 · 기록 없음</title></rect>
+<rect class="cell" x="90" y="106" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-30 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="90" y="120" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-03-31 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="90" y="134" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-01 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="90" y="148" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-02 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="90" y="162" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-03 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="90" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-04-04 · 기록 없음</title></rect>
+<rect class="cell" x="104" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-04-05 · 기록 없음</title></rect>
+<rect class="cell" x="104" y="106" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-06 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="104" y="120" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-07 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="104" y="134" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-08 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="104" y="148" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-09 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="104" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-04-10 · 기록 없음</title></rect>
+<rect class="cell" x="104" y="176" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-11 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="118" y="92" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-04-12 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="118" y="106" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-13 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="118" y="120" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-14 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="118" y="134" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-15 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="118" y="148" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-16 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="118" y="162" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-17 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="118" y="176" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-18 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="132" y="92" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-04-19 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="132" y="106" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-20 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="132" y="120" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-21 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="132" y="134" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-22 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="132" y="148" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-23 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="132" y="162" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-24 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="132" y="176" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-04-25 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="146" y="92" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-26 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="146" y="106" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-27 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="146" y="120" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-28 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="146" y="134" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-04-29 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="146" y="148" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-04-30 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="146" y="162" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-05-01 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="146" y="176" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-02 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="160" y="92" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-05-03 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="160" y="106" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-04 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="160" y="120" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-05-05 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="160" y="134" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-06 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="160" y="148" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-07 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="160" y="162" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-05-08 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="160" y="176" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-09 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="174" y="92" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-10 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="174" y="106" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-11 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="174" y="120" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-12 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="174" y="134" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-05-13 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="174" y="148" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-14 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="174" y="162" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-15 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="174" y="176" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-16 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="188" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-05-17 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="188" y="106" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-05-18 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="188" y="120" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-05-19 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="188" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-05-20 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="188" y="148" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-05-21 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="188" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-05-22 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="188" y="176" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-05-23 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="202" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-05-24 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="202" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-05-25 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="202" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-05-26 · 기록 없음</title></rect>
+<rect class="cell" x="202" y="134" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-05-27 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="202" y="148" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-05-28 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="202" y="162" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-05-29 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="202" y="176" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-05-30 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="216" y="92" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-05-31 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="216" y="106" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-06-01 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="216" y="120" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-06-02 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="216" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-03 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="216" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-04 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="216" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-05 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="216" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-06 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="230" y="92" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-06-07 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="230" y="106" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-06-08 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="230" y="120" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-06-09 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="230" y="134" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-06-10 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="230" y="148" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-06-11 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="230" y="162" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-06-12 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="230" y="176" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-06-13 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="244" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-14 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="244" y="106" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-06-15 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="244" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-16 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="244" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-06-17 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="244" y="148" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-06-18 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="244" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-19 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="244" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-20 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="258" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-21 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="258" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-22 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="258" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-23 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="258" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-24 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="258" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-25 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="258" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-26 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="258" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-27 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="272" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-28 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="272" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-29 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="272" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-06-30 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="272" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-01 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="272" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-02 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="272" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-03 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="272" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-04 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="286" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-05 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="286" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-06 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="286" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-07 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="286" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-07-08 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="286" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-09 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="286" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-10 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="286" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-11 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="300" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-12 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="300" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-13 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="300" y="120" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-07-14 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="300" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-07-15 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="300" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-16 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="300" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-17 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="300" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-18 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="314" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-19 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="314" y="106" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-07-20 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="314" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-21 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="314" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-07-22 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="314" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-23 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="314" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-24 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="314" y="176" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-07-25 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="328" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-26 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="328" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-27 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="328" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-28 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="328" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-29 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="328" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-07-30 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="328" y="162" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-07-31 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="328" y="176" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-08-01 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="342" y="92" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-08-02 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="342" y="106" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-03 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="342" y="120" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-04 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="342" y="134" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-08-05 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="342" y="148" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-06 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="342" y="162" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-07 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="342" y="176" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-08 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="356" y="92" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-09 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="356" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-08-10 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="356" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-08-11 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="356" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-12 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="356" y="148" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-13 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="356" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-08-14 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="356" y="176" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-15 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="370" y="92" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-16 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="370" y="106" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-08-17 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="370" y="120" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-18 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="370" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-19 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="370" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-08-20 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="370" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-08-21 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="370" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-08-22 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="384" y="92" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-23 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="384" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-08-24 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="384" y="120" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-25 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="384" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-26 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="384" y="148" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-08-27 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="384" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-08-28 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="384" y="176" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-08-29 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="398" y="92" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-08-30 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="398" y="106" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-08-31 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="398" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-01 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="398" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-02 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="398" y="148" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-09-03 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="398" y="162" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-09-04 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="398" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-05 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="412" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-06 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="412" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-07 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="412" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-08 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="412" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-09 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="412" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-10 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="412" y="162" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-09-11 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="412" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-12 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="426" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-13 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="426" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-14 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="426" y="120" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-09-15 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="426" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-09-16 · 기록 없음</title></rect>
+<rect class="cell" x="426" y="148" width="11" height="11" rx="2.5" fill="#E7DDFF"><title>2026-09-17 · 1백만–1천만 토큰 미만</title></rect>
+<rect class="cell" x="426" y="162" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-09-18 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="426" y="176" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-09-19 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="440" y="92" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-09-20 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="440" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-21 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="440" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-22 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="440" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-23 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="440" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-24 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="440" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-25 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="440" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-26 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="454" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-27 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="454" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-28 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="454" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-29 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="454" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-09-30 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="454" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-01 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="454" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-02 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="454" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-03 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="468" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-04 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="468" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-05 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="468" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-06 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="468" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-07 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="468" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-08 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="468" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-09 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="468" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-10 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="482" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-11 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="482" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-12 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="482" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-13 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="482" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-14 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="482" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-15 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="482" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-16 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="482" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-17 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="496" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-18 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="496" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-19 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="496" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-20 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="496" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-21 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="496" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-22 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="496" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-23 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="496" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-24 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="510" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-25 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="510" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-26 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="510" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-27 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="510" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-10-28 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="510" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-29 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="510" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-30 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="510" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-10-31 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="524" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-01 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="524" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-02 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="524" y="120" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-11-03 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="524" y="134" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-11-04 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="524" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-05 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="524" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-06 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="524" y="176" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-11-07 · 1천만–1억 토큰</title></rect>
+<rect class="cell" x="538" y="92" width="11" height="11" rx="2.5" fill="#A17FFF"><title>2026-11-08 · 1억–10억 토큰</title></rect>
+<rect class="cell" x="538" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-09 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="538" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-10 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="538" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-11 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="538" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-12 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="538" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-13 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="538" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-14 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="552" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-15 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="552" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-16 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="552" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-17 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="552" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-18 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="552" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-19 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="552" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-20 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="552" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-21 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="566" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-22 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="566" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-23 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="566" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-24 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="566" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-25 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="566" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-26 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="566" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-27 · 10,376,249,173 토큰</title></rect>
+<rect class="cell" x="566" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-28 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="580" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-29 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="580" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-11-30 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="580" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-12-01 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="580" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-12-02 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="580" y="148" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-12-03 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="580" y="162" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-12-04 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="580" y="176" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-12-05 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="594" y="92" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-12-06 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="594" y="106" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-12-07 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="594" y="120" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-12-08 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="594" y="134" width="11" height="11" rx="2.5" fill="#7C4DFF"><title>2026-12-09 · 10억 토큰 이상</title></rect>
+<rect class="cell" x="594" y="148" width="11" height="11" rx="2.5" fill="#C2A7FF"><title>2026-12-10 · 20,976,256 토큰</title></rect>
+<rect class="cell" x="594" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-11 · 0 토큰</title></rect>
+<rect class="cell" x="594" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-12 · 0 토큰</title></rect>
+<rect class="cell" x="608" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-13 · 0 토큰</title></rect>
+<rect class="cell" x="608" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-14 · 0 토큰</title></rect>
+<rect class="cell" x="608" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-15 · 0 토큰</title></rect>
+<rect class="cell" x="608" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-16 · 0 토큰</title></rect>
+<rect class="cell" x="608" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-17 · 0 토큰</title></rect>
+<rect class="cell" x="608" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-18 · 0 토큰</title></rect>
+<rect class="cell" x="608" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-19 · 0 토큰</title></rect>
+<rect class="cell" x="622" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-20 · 0 토큰</title></rect>
+<rect class="cell" x="622" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-21 · 0 토큰</title></rect>
+<rect class="cell" x="622" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-22 · 0 토큰</title></rect>
+<rect class="cell" x="622" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-23 · 0 토큰</title></rect>
+<rect class="cell" x="622" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-24 · 0 토큰</title></rect>
+<rect class="cell" x="622" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-25 · 0 토큰</title></rect>
+<rect class="cell" x="622" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-26 · 0 토큰</title></rect>
+<rect class="cell" x="636" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-27 · 0 토큰</title></rect>
+<rect class="cell" x="636" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-28 · 0 토큰</title></rect>
+<rect class="cell" x="636" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-29 · 0 토큰</title></rect>
+<rect class="cell" x="636" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-30 · 0 토큰</title></rect>
+<rect class="cell" x="636" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2026-12-31 · 0 토큰</title></rect>
+<rect class="cell" x="636" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-01 · 0 토큰</title></rect>
+<rect class="cell" x="636" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-02 · 0 토큰</title></rect>
+<rect class="cell" x="650" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-03 · 0 토큰</title></rect>
+<rect class="cell" x="650" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-04 · 0 토큰</title></rect>
+<rect class="cell" x="650" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-05 · 0 토큰</title></rect>
+<rect class="cell" x="650" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-06 · 0 토큰</title></rect>
+<rect class="cell" x="650" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-07 · 0 토큰</title></rect>
+<rect class="cell" x="650" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-08 · 0 토큰</title></rect>
+<rect class="cell" x="650" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-09 · 0 토큰</title></rect>
+<rect class="cell" x="664" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-10 · 0 토큰</title></rect>
+<rect class="cell" x="664" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-11 · 0 토큰</title></rect>
+<rect class="cell" x="664" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-12 · 0 토큰</title></rect>
+<rect class="cell" x="664" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-13 · 0 토큰</title></rect>
+<rect class="cell" x="664" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-14 · 0 토큰</title></rect>
+<rect class="cell" x="664" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-15 · 0 토큰</title></rect>
+<rect class="cell" x="664" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-16 · 0 토큰</title></rect>
+<rect class="cell" x="678" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-17 · 0 토큰</title></rect>
+<rect class="cell" x="678" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-18 · 0 토큰</title></rect>
+<rect class="cell" x="678" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-19 · 0 토큰</title></rect>
+<rect class="cell" x="678" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-20 · 0 토큰</title></rect>
+<rect class="cell" x="678" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-21 · 0 토큰</title></rect>
+<rect class="cell" x="678" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-22 · 0 토큰</title></rect>
+<rect class="cell" x="678" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-23 · 0 토큰</title></rect>
+<rect class="cell" x="692" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-24 · 0 토큰</title></rect>
+<rect class="cell" x="692" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-25 · 0 토큰</title></rect>
+<rect class="cell" x="692" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-26 · 0 토큰</title></rect>
+<rect class="cell" x="692" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-27 · 0 토큰</title></rect>
+<rect class="cell" x="692" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-28 · 0 토큰</title></rect>
+<rect class="cell" x="692" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-29 · 0 토큰</title></rect>
+<rect class="cell" x="692" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-30 · 0 토큰</title></rect>
+<rect class="cell" x="706" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-01-31 · 0 토큰</title></rect>
+<rect class="cell" x="706" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-01 · 0 토큰</title></rect>
+<rect class="cell" x="706" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-02 · 0 토큰</title></rect>
+<rect class="cell" x="706" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-03 · 0 토큰</title></rect>
+<rect class="cell" x="706" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-04 · 0 토큰</title></rect>
+<rect class="cell" x="706" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-05 · 0 토큰</title></rect>
+<rect class="cell" x="706" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-06 · 0 토큰</title></rect>
+<rect class="cell" x="720" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-07 · 0 토큰</title></rect>
+<rect class="cell" x="720" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-08 · 0 토큰</title></rect>
+<rect class="cell" x="720" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-09 · 0 토큰</title></rect>
+<rect class="cell" x="720" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-10 · 0 토큰</title></rect>
+<rect class="cell" x="720" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-11 · 0 토큰</title></rect>
+<rect class="cell" x="720" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-12 · 0 토큰</title></rect>
+<rect class="cell" x="720" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-13 · 0 토큰</title></rect>
+<rect class="cell" x="734" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-14 · 0 토큰</title></rect>
+<rect class="cell" x="734" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-15 · 0 토큰</title></rect>
+<rect class="cell" x="734" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-16 · 0 토큰</title></rect>
+<rect class="cell" x="734" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-17 · 0 토큰</title></rect>
+<rect class="cell" x="734" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-18 · 0 토큰</title></rect>
+<rect class="cell" x="734" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-19 · 0 토큰</title></rect>
+<rect class="cell" x="734" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-20 · 0 토큰</title></rect>
+<rect class="cell" x="748" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-21 · 0 토큰</title></rect>
+<rect class="cell" x="748" y="106" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-22 · 0 토큰</title></rect>
+<rect class="cell" x="748" y="120" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-23 · 0 토큰</title></rect>
+<rect class="cell" x="748" y="134" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-24 · 0 토큰</title></rect>
+<rect class="cell" x="748" y="148" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-25 · 0 토큰</title></rect>
+<rect class="cell" x="748" y="162" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-26 · 0 토큰</title></rect>
+<rect class="cell" x="748" y="176" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-27 · 0 토큰</title></rect>
+<rect class="cell" x="762" y="92" width="11" height="11" rx="2.5" fill="#EFEFF2"><title>2027-02-28 · 0 토큰</title></rect>
+<text x="34" y="228" font-size="11" fill="#8A8A90">적음</text>
+<rect class="legend" x="68" y="217" width="11" height="11" rx="2.5" fill="#EFEFF2"/>
+<rect class="legend" x="82" y="217" width="11" height="11" rx="2.5" fill="#E7DDFF"/>
+<rect class="legend" x="96" y="217" width="11" height="11" rx="2.5" fill="#C2A7FF"/>
+<rect class="legend" x="110" y="217" width="11" height="11" rx="2.5" fill="#A17FFF"/>
+<rect class="legend" x="124" y="217" width="11" height="11" rx="2.5" fill="#7C4DFF"/>
+<text x="137" y="228" font-size="11" fill="#8A8A90">많음</text>
+<text x="34" y="251" font-size="11" fill="#8A8A90">remorser.com 토큰 달력 그대로 · 스냅샷 2026-12-10 04:32 · 실시간 수치는 remorser.com에서 확인</text>
+</svg>
